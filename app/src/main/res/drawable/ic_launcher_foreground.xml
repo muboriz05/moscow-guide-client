@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="21"
+        android:translateY="21">
+        <!-- Main building contour of Moscow guides -->
+        <path
+            android:fillColor="#F59E0B"
+            android:pathData="M12,50 L20,30 L24,30 L32,50 Z M20,50 L24,50 L24,38 L20,38 Z M22,12 L22,29 L22,12"
+            android:strokeWidth="2"
+            android:strokeColor="#F59E0B"
+            android:strokeLineCap="round"/>
+        <path
+            android:fillColor="#FCD34D"
+            android:pathData="M32,50 L42,22 L46,22 L56,50 Z M42,50 L46,50 L46,30 L42,30 Z M44,4 L44,21 L44,4"
+            android:strokeWidth="2.5"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"/>
+        <path
+            android:fillColor="#D97706"
+            android:pathData="M2,50 L10,38 L14,38 L22,50 Z M10,50 L14,50 L14,44 L10,44 Z"
+            android:strokeWidth="1.5"
+            android:strokeColor="#D97706"
+            android:strokeLineCap="round"/>
+        <!-- Star on towers -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M44,0 L45.5,3 L49,3 L46.5,5 L47.5,8 L44,6.3 L40.5,8 L41.5,5 L39,3 L42.5,3 Z"/>
+    </group>
+</vector>

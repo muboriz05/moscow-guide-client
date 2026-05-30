@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "543535121218",
+    "project_id": "moscowguide-c86b5",
+    "storage_bucket": "moscowguide-c86b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543535121218:android:3206547c6e52df549cfedb",
+        "android_client_info": {
+          "package_name": "com.moscow.guide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBet8gKsO2c3uftlnFzHrZcL-VNyHKykSE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
